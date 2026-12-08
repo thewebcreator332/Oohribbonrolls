@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Oohribbonrolls – Bouquets &amp; Bouquet Materials</title>
+<meta name="claude:search" content="Online shop for flower bouquets and bouquet-making materials such as ribbon rolls, wrapping paper and floral supplies. Visitors browse products, add them to a cart and send their order through a form that opens WhatsApp. Soft blush, rose and plum look, similar to a boutique florist storefront.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,600&family=DM+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand serif" href="#top" aria-label="Oohribbonrolls home">
+<svg width="40" height="40" viewBox="0 0 200 200" aria-hidden="true"><g transform="translate(0,-8)"><g fill="#E9A0B0" stroke="#FBF3EE" stroke-width="3"><ellipse cx="100" cy="62" rx="26" ry="40"/><ellipse cx="100" cy="62" rx="26" ry="40" transform="rotate(60 100 100)"/><ellipse cx="100" cy="62" rx="26" ry="40" transform="rotate(120 100 100)"/><ellipse cx="100" cy="62" rx="26" ry="40" transform="rotate(180 100 100)"/><ellipse cx="100" cy="62" rx="26" ry="40" transform="rotate(240 100 100)"/><ellipse cx="100" cy="62" rx="26" ry="40" transform="rotate(300 100 100)"/></g><circle cx="100" cy="100" r="36" fill="#C94F6D"/><g fill="none" stroke="#FBF3EE" stroke-width="3"><circle cx="100" cy="100" r="27"/><circle cx="100" cy="100" r="18"/><circle cx="100" cy="100" r="9"/></g><path d="M118 132 C130 160 160 150 172 180" fill="none" stroke="#5B2A44" stroke-width="9" stroke-linecap="round"/></g></svg>
+<span><i>Ooh</i>ribbonrolls</span></a>
+<nav><a href="#shop">Shop</a><a href="#how">How to order</a></nav>
+<button class="btn cartbtn" id="openCart" aria-label="Open cart">Cart <span class="badge" id="count">0</span></button>
+</div></header>
+
+<main id="top">
+<div class="wrap">
+<div class="hero">
+<div>
+<h1><i>Ooh</i>, something beautiful is on its way.</h1>
+<p>Ready-made bouquets and everything you need to make your own: ribbon rolls, wrapping, floral supplies and more.</p>
+<div class="acts"><a class="btn" href="#shop">Shop now</a><a class="btn ghost" href="#how">How to order</a></div>
+</div>
+<div class="herobox" id="heroArt"></div>
+</div>
+
+<section id="shop">
+<h2>Our shop</h2>
+<p class="sub">Bouquets and bouquet materials. Add what you like, then send your order on WhatsApp.</p>
+<div class="tabs" role="group" aria-label="Filter products">
+<button class="tab" data-f="all" aria-pressed="true">All</button>
+<button class="tab" data-f="bouquet" aria-pressed="false">Bouquets</button>
+<button class="tab" data-f="material" aria-pressed="false">Bouquet materials</button>
+</div>
+<div class="grid" id="grid"></div>
+</section>
+
+<section id="how">
+<h2>How to order</h2>
+<p class="sub">Simple, and it all happens on WhatsApp.</p>
+<div class="steps">
+<div class="step"><b>1</b><h3>Add to cart</h3><p>Pick bouquets and materials you like.</p></div>
+<div class="step"><b>2</b><h3>Press Order now</h3><p>The button appears once your cart has items.</p></div>
+<div class="step"><b>3</b><h3>Fill the form</h3><p>Your name, phone, address and delivery date.</p></div>
+<div class="step"><b>4</b><h3>Send on WhatsApp</h3><p>Your order opens as a ready message to us.</p></div>
+</div>
+</section>
+</div>
+</main>
+<footer><div class="wrap"><span class="serif" style="font-size:20px;color:var(--ink)"><i style="color:var(--rose)">Ooh</i>ribbonrolls</span><br>Bouquets &amp; bouquet materials · Online shop</div></footer>
+
+<button class="btn fab" id="fab" hidden>Confirm order</button>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Your cart" aria-hidden="true">
+<div class="dh"><h2 style="font-size:24px">Your cart</h2><button class="x" id="closeCart" aria-label="Close cart">×</button></div>
+<div class="items" id="items"></div>
+<div class="df" id="cartFoot" hidden><button class="btn" id="orderBtn">Order now</button></div>
+</aside>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="mbox">
+<div style="display:flex;justify-content:space-between;align-items:center"><h2 id="mt" style="font-size:26px">Your order details</h2><button class="x" id="closeModal" aria-label="Close form">×</button></div>
+<div class="sum" id="sum"></div>
+<form id="form">
+<label for="fn">Your name</label><input id="fn" required autocomplete="name">
+<label for="fp">Phone number</label><input id="fp" type="tel" required autocomplete="tel">
+<label for="fa">Delivery address</label><textarea id="fa" rows="2" required></textarea>
+<label for="fd">Delivery date (optional)</label><input id="fd" type="date">
+<label for="fm">Note or card message (optional)</label><textarea id="fm" rows="2"></textarea>
+<div style="margin-top:16px"><button class="btn" type="submit" style="width:100%">Send order on WhatsApp</button></div>
+<p class="note">This opens WhatsApp with your order ready to send. We'll confirm the price and delivery there.</p>
+</form>
+</div></div>
+
+<script src="script.js"></script>
+</body>
+</html>
